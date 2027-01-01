@@ -1,6 +1,7 @@
 source: https://kubernetes.io/releases/
-retrieved: "2026-10-01"
+retrieved: "2027-01-01"
 releases:
+  "1.38": "2028-02-28"
   "1.37": "2027-10-28"
   "1.36": "2027-06-28"
   "1.35": "2027-02-28"
